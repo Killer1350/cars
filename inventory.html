@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inventory | AutoDeal Abuja</title>
+  <meta name="description" content="Browse AutoDeal's available luxury and performance cars in Abuja with direct WhatsApp purchase inquiries." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body data-page="inventory">
+  <div class="page-shell">
+    <header class="site-header reveal">
+      <a class="brand" href="index.html" aria-label="AutoDeal home">
+        <span class="logo">AD</span>
+        <span class="brand-copy">
+          <strong>AutoDeal</strong>
+          <span>Luxury and performance cars in Abuja</span>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="inventory.html" data-nav="inventory">Inventory</a>
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="https://wa.me/2347046557627" target="_blank" rel="noreferrer">WhatsApp Sales</a>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Available stock</p>
+        <h1>Find the right car faster.</h1>
+        <p class="lead">Search by model, condition, and location, then move straight into WhatsApp with the exact car and price prefilled.</p>
+      </section>
+
+      <section class="inventory-section">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Showroom inventory</p>
+            <h2>Current listings</h2>
+          </div>
+          <p id="resultsSummary" class="results-summary">Showing all listings</p>
+        </div>
+
+        <div class="controls-bar reveal reveal-delay-1" role="search" aria-label="Search cars">
+          <label class="field search-field">
+            <span>Search</span>
+            <input id="q" type="search" placeholder="BMW, Ferrari, Toyota..." oninput="renderInventory()" />
+          </label>
+          <label class="field">
+            <span>Sort</span>
+            <select id="sort" onchange="renderInventory()">
+              <option value="default">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Condition</span>
+            <select id="platform" onchange="renderInventory()">
+              <option value="all">All types</option>
+              <option value="new">New</option>
+              <option value="used">Used</option>
+              <option value="certified">Certified</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Area</span>
+            <select id="area" onchange="renderInventory()">
+              <option value="all">All Abuja areas</option>
+              <option value="wuse">Wuse</option>
+              <option value="maitama">Maitama</option>
+              <option value="garki">Garki</option>
+              <option value="jabi">Jabi</option>
+              <option value="asokoro">Asokoro</option>
+            </select>
+          </label>
+          <button class="btn btn-primary filter-btn" type="button" onclick="renderInventory()">Apply</button>
+        </div>
+
+        <section id="carList" class="grid"></section>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <div>
+        <p class="eyebrow">Next step</p>
+        <h2>See something you like? Lock in a viewing today.</h2>
+      </div>
+      <div class="footer-actions">
+        <p>High-intent buyers can move quickly with direct WhatsApp inquiry.</p>
+        <a class="btn btn-primary" href="contact.html">Speak to Sales</a>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
